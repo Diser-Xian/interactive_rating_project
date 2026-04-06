@@ -5,28 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  <link rel="stylesheet" href="style.css">  
+  <link  href="style.css" rel="stylesheet">
   <title>Frontend Mentor | Interactive rating component</title>
 
 </head>
 <body>
 
     <!-- Rating state start -->
-    <section class="rating_section">
+    <section class="rating_section" id="start_section">
       <img src="images/icon-star.svg" alt="star icon" class="star_icon">
       <h2>How did we do?</h2>
       <p>
-      Please let us know how we did with your support request. All feedback is appreciated 
-      to help us improve our offering!
+        Please let us know how we did with your support request. All feedback is appreciated 
+        to help us improve our offering!
       </p>
+
       <div class="rating_score">
-        <button>1</button>
-        <button>2</button>
-        <button>3</button>
-        <button>4</button>
-        <button>5</button>
+        <button class="btn_score">1</button>
+        <button class="btn_score">2</button>
+        <button class="btn_score">3</button>
+        <button class="btn_score">4</button>
+        <button class="btn_score">5</button>
       </div>
-      <button type="submit" class="submit_btn">Submit</button>
+
+      <button type="submit" class="submit_btn" id="submit">Submit</button>
       
     </section>
     <!-- Rating state end -->
@@ -34,22 +36,27 @@
 
 
     <!-- Thank you state start -->
-    <section class="thanking_section">
-      <p>You selected <span>1</span> out of 5</p>
+    <section class="thanking_section" id="end_section">
+      
+      <img src="images/illustration-thank-you.svg" alt="">
+      <p class="score">You selected <span id="rate_score"></span> out of 5</p>
 
       <h1>Thank you!</h1>
       
-      <p>
-      We appreciate you taking the time to give a rating. If you ever need more support, 
-      don’t hesitate to get in touch!
+      <p class="thank_sentence">
+        We appreciate you taking the time to give a rating. If you ever need more support, 
+        don’t hesitate to get in touch!
       </p>
     </section>
     <!-- Thank you state end -->
 
   
   <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+    <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.</p> 
+    <p>Coded by <a href="#">Diser Xian</a>.</p>
   </footer>
+
+  <script src="script.js" defer></script>
+
 </body>
 </html>
