@@ -81,12 +81,12 @@ body{
     background-color: var(--orange-color);
     color: var(--Grey-950);
     border: none;
-
+    transition: 200ms;
 }
-
-.rating_section .submit_btn:active{
+.rating_section .submit_btn:hover{
     background-color: var(--white-color);
-    transition: 40ms;
+    border: 2px solid var(--orange-color);
+    transition: 200ms;
 }
 
 
@@ -104,6 +104,8 @@ body{
     width: clamp(250px, 90vw, 400px);
     transition: 200ms;
 }
+
+
 .thanking_section .score{
     text-align: center;
     font-size: 15px;
