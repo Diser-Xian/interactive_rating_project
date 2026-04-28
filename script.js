@@ -35,7 +35,7 @@ function changeSection(){
     else{
         scoreDisplay.textContent = rateScore;
         ratingSection.style.display = "none";
-        thankSection.style.display = "flex"
+        thankSection.style.display = "flex";
         console.log("Thank you!!");
     }
 }
